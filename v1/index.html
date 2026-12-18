@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شركة السند للمحاماة</title>
+<meta name="claude:search" content="موقع عربي لشركة محاماة واستشارات قانونية يقدّم خدماته للأفراد والشركات. يعرض الخدمات في تبويبين، وباقات يختار منها الزائر الخدمات ويطلب عرض سعر، وخطوات العمل والأسئلة الشائعة ونموذج حجز استشارة. تصميم كحلي وذهبي بواجهة فيها فيديو خلفية وسلايدر نصوص متحركة وجزيئات تتفاعل مع المؤشر، على طراز مواقع مكاتب المحاماة السعودية.">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --navy:#0c2148;--navy2:#13305f;--gold:#b48a4c;--gold2:#d6b27a;
+  --bg:light-dark(#ffffff,#081631);--soft:light-dark(#f4f1ea,#0d1f42);--ink:light-dark(#14203a,#e9edf5);
+  --mute:light-dark(#566079,#a9b4c9);--line:light-dark(#e2ddd2,#21365f);--card:light-dark(#fff,#0f2550)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Kufi Arabic","IBM Plex Sans Arabic",sans-serif;line-height:1.35;margin:0}
+h2{font-size:clamp(26px,3.6vw,38px);margin-bottom:12px}
+h3{font-size:19px}
+p{margin:0 0 12px}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:auto;padding:0 20px}
+section{padding:84px 0}
+.lead{color:var(--mute);max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 24px;border-radius:4px;border:0;font:600 16px "IBM Plex Sans Arabic",sans-serif;cursor:pointer;background:var(--gold);color:#fff;transition:.2s}
+.btn:hover{background:#9d763d}
+.btn.ghost{background:transparent;border:1.5px solid #ffffff88;color:#fff}
+.btn.ghost:hover{background:#ffffff1a}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* top bar + header */
+.top{background:var(--navy);color:#c9d2e4;font-size:14px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;padding-block:8px}
+.top span{display:inline-flex;gap:6px;align-items:center}
+.top svg{width:16px;height:16px;stroke:var(--gold2)}
+header{position:sticky;top:0;z-index:20;background:#0c2148f2;backdrop-filter:blur(8px);border-bottom:1px solid #ffffff14}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:76px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font:800 19px "Noto Kufi Arabic",sans-serif;line-height:1.2}
+.logo small{display:block;font:500 12px "IBM Plex Sans Arabic",sans-serif;color:var(--gold2)}
+.logo svg{width:44px;height:44px;stroke:var(--gold2);stroke-width:1.4;fill:none}
+nav{display:flex;gap:4px;margin-inline-start:auto}
+nav a{color:#dfe5f1;padding:10px 12px;border-radius:4px;font-weight:500}
+nav a:hover{color:var(--gold2)}
+.menu{display:none;margin-inline-start:auto;background:none;border:1px solid #ffffff40;color:#fff;width:46px;height:44px;border-radius:4px;cursor:pointer}
+header .btn{min-height:42px}
+@media(max-width:960px){
+  nav{display:none;position:absolute;inset:76px 0 auto 0;flex-direction:column;background:var(--navy);padding:10px 20px 18px}
+  nav.open{display:flex}.menu{display:block}header .btn{display:none}}
+
+/* hero */
+.hero{position:relative;color:#fff;height:min(88vh,740px);min-height:560px;background:var(--navy);overflow:hidden}
+.slide{position:absolute;inset:0;display:grid;align-items:center;padding:40px 0 90px;opacity:0;visibility:hidden;transition:opacity 1.1s ease,visibility 1.1s}
+.slide.on{opacity:1;visibility:visible;z-index:1}
+.bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.shade{position:absolute;inset:0;background:linear-gradient(270deg,#0c2148f2 18%,#0c214877 70%,#0c214844),linear-gradient(0deg,#0c2148cc,transparent 40%)}
+#vt{position:absolute;z-index:3;top:20px;inset-inline-start:20px;width:44px;height:44px;border-radius:50%;border:1px solid #ffffff55;background:#0c214866;color:#fff;cursor:pointer;display:grid;place-items:center}
+#vt:hover{background:var(--gold);border-color:var(--gold)}
+#vt svg{width:18px;height:18px}
+.slide .wrap{position:relative;z-index:2;width:100%}
+.kick{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-weight:600;font-size:17px;margin-bottom:16px;min-height:30px}
+.kick::before{content:"";width:34px;height:2px;background:var(--gold2)}
+.typed{color:#fff;border-inline-end:2px solid var(--gold2);padding-inline-end:4px;animation:caret .8s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.hero h1{font-size:clamp(34px,6vw,62px);line-height:1.22;margin-bottom:18px;max-width:760px}
+.hero h1 span{display:inline-block;opacity:0}
+.slide.on h1 span{animation:word .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(.25s + var(--i)*.12s)}
+@keyframes word{from{opacity:0;transform:translateY(40px) rotate(4deg);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.hero p,.hero .acts{opacity:0}
+.slide.on p{animation:up .9s .9s ease forwards}.slide.on .acts{animation:up .9s 1.15s ease forwards}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.hero p{font-size:clamp(17px,1.8vw,19px);color:#dbe2ef;max-width:620px;margin-bottom:28px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.ctl{position:absolute;z-index:3;bottom:84px;inset-inline:0}
+.ctl .wrap{display:flex;align-items:center;gap:14px}
+.ctl button{width:46px;height:46px;border-radius:50%;border:1px solid #ffffff55;background:#ffffff10;color:#fff;cursor:pointer;display:grid;place-items:center;transition:.25s}
+.ctl button:hover{background:var(--gold);border-color:var(--gold)}
+.dots{display:flex;gap:8px;margin-inline-start:6px}
+.dots button{width:44px;height:44px;border:0;background:none;padding:0;position:relative}
+.dots button::before{content:"";position:absolute;inset:20px 4px;border-radius:2px;background:#ffffff40}
+.dots button i{position:absolute;inset:20px 4px;border-radius:2px;background:var(--gold2);transform:scaleX(0);transform-origin:right}
+.dots button.on i{animation:fill var(--d,7s) linear forwards}
+@keyframes fill{to{transform:scaleX(1)}}
+.count{margin-inline-start:auto;font:700 15px "Noto Kufi Arabic",sans-serif;color:#c9d2e4}
+.count b{color:#fff;font-size:24px}
+.scrolldn{position:absolute;z-index:3;bottom:22px;left:50%;translate:-50% 0;width:26px;height:42px;border:2px solid #ffffff70;border-radius:14px}
+.scrolldn::after{content:"";position:absolute;top:8px;left:50%;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold2);animation:wheel 1.6s infinite}
+@keyframes wheel{to{transform:translateY(14px);opacity:0}}
+@media(max-width:600px){.ctl{bottom:70px}.ctl button{width:44px;height:44px}.count{display:none}}
+.facts{position:relative;z-index:2;margin-top:-58px}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);box-shadow:0 18px 50px #0c214826;border-radius:6px;padding:0}
+.facts div{padding:22px 24px;border-inline-start:1px solid var(--line);display:flex;gap:14px;align-items:center}
+.facts div:first-child{border:0}
+.facts svg{flex:none;color:var(--gold)}
+.facts b{display:block;font:700 16px "Noto Kufi Arabic",sans-serif}
+.facts small{color:var(--mute);font-size:14px;line-height:1.5;display:block}
+@media(max-width:860px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(3){border:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:480px){.facts .wrap{grid-template-columns:minmax(0,1fr)}.facts div{border:0!important;border-top:1px solid var(--line)!important}.facts div:first-child{border-top:0!important}}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+.about .pic{position:relative}
+.about .pic img{border-radius:6px;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.about .pic img+img{position:absolute;width:46%;bottom:-36px;inset-inline-start:-20px;border:8px solid var(--bg);aspect-ratio:1}
+.mvv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.mvv div{background:var(--soft);border-radius:6px;padding:18px}
+.mvv h3{font-size:17px;color:var(--gold);margin-bottom:6px}
+.mvv p{font-size:15px;color:var(--mute);margin:0;line-height:1.65}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.about .pic img+img{display:none}.mvv{grid-template-columns:minmax(0,1fr)}}
+
+/* services */
+.services{background:var(--soft)}
+.head{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:end;margin-bottom:34px}
+.tabs{display:flex;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:5px}
+.tabs button{min-height:44px;padding:0 22px;border:0;border-radius:4px;background:none;color:var(--ink);font:600 16px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px 24px;transition:.25s}
+.svc:hover{border-color:var(--gold);transform:translateY(-3px)}
+.svc .ic{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#b48a4c1f;color:var(--gold);margin-bottom:16px}
+.svc h3{margin-bottom:8px}
+.svc p{color:var(--mute);font-size:15.5px;margin-bottom:14px}
+.svc ul{margin:0;padding:0;list-style:none;font-size:14.5px;display:flex;flex-wrap:wrap;gap:6px}
+.svc li{background:var(--soft);border-radius:3px;padding:2px 10px}
+
+/* band */
+.band{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.16}
+.band .wrap{position:relative}
+.band .lead{color:#c9d2e4}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:40px;counter-reset:s}
+.steps div{padding:0 22px 0 10px;border-inline-start:1px solid #ffffff26;position:relative}
+.steps div:first-child{border:0;padding-inline-start:0}
+.steps b{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1.5px solid var(--gold2);color:var(--gold2);font:700 20px "Noto Kufi Arabic",sans-serif;margin-bottom:14px}
+.steps h3{margin-bottom:6px}
+.steps p{color:#c9d2e4;font-size:15.5px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 0}.steps div:nth-child(3){border:0;padding-inline-start:0}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}.steps div{border:0;padding:0}}
+
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.pack{border:1px solid var(--line);border-radius:6px;padding:30px;background:var(--card);display:flex;flex-direction:column}
+.pack.featured{border:2px solid var(--gold)}
+.pack .tag{align-self:start;background:#b48a4c1f;color:var(--gold);font-weight:600;font-size:14px;border-radius:3px;padding:2px 10px;margin-bottom:12px}
+.pack h3{font-size:22px;margin-bottom:6px}
+.pack>p{color:var(--mute)}
+.pack fieldset{border:0;padding:0;margin:10px 0 20px;display:grid;gap:4px}
+.pack label{display:flex;gap:10px;align-items:center;min-height:40px;cursor:pointer;border-bottom:1px dashed var(--line)}
+.pack input{width:19px;height:19px;accent-color:var(--gold)}
+.pack .btn{margin-top:auto;justify-content:center}
+@media(max-width:760px){.pk{grid-template-columns:minmax(0,1fr)}}
+
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:50px}
+.faq img{border-radius:6px;margin-top:22px;aspect-ratio:4/3;object-fit:cover;width:100%}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:52px;font:600 17px "IBM Plex Sans Arabic",sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:26px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute)}
+@media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}.faq img{display:none}}
+
+/* contact */
+.contact{background:var(--soft)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px}
+.info{background:var(--navy);color:#fff;border-radius:6px;padding:34px}
+.info h2{font-size:28px}
+.info p{color:#c9d2e4}
+.info ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:18px}
+.info li{display:flex;gap:14px;align-items:flex-start}
+.info li svg{flex:none;color:var(--gold2)}
+.info small{display:block;color:#a9b4c9;font-size:13.5px}
+form{background:var(--card);border-radius:6px;padding:34px;border:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form h2{grid-column:1/-1;font-size:28px;margin:0}
+form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+form .full{grid-column:1/-1}
+input,select,textarea{font:16px "IBM Plex Sans Arabic",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:11px 12px;min-height:46px;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:transparent}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:4px;padding:0 14px;min-height:44px;font-weight:500;cursor:pointer}
+.seg input{width:18px;height:18px;min-height:0;accent-color:var(--gold)}
+#ok{grid-column:1/-1;display:none;background:#b48a4c1f;border-inline-start:4px solid var(--gold);padding:12px 16px;border-radius:4px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){form{grid-template-columns:minmax(0,1fr);padding:24px}}
+
+footer{background:#081631;color:#a9b4c9;padding:60px 0 0;font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h3{color:#fff;font-size:17px;margin-bottom:14px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer a:hover{color:var(--gold2)}
+footer .base{border-top:1px solid #ffffff14;margin-top:44px;padding:18px 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font-size:13.5px}
+@media(max-width:860px){footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){footer .cols{grid-template-columns:minmax(0,1fr)}}
+/* header on scroll */
+header{transition:background .3s}header .wrap{transition:min-height .3s}
+header.small .wrap{min-height:62px}header.small{background:#0c2148}
+
+/* moving strip */
+.stripbox{position:relative;margin-top:56px}
+.strip{background:var(--gold);color:#fff;overflow:hidden;padding:16px 0;direction:ltr;max-height:90px;transition:max-height .5s ease,padding .5s ease,opacity .4s}
+.stripbox.off .strip{max-height:0;padding-block:0;opacity:0}
+#st{position:absolute;z-index:3;left:16px;top:-20px;width:40px;height:40px;border-radius:50%;border:2px solid var(--bg);background:var(--navy);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 16px #0003;transition:.3s}
+#st:hover{background:var(--gold);transform:scale(1.1)}
+#st svg{width:18px;height:18px;transition:transform .4s}
+.stripbox.off #st svg{transform:rotate(180deg)}
+.stripbox.off{margin-bottom:20px}
+.track{display:flex;width:max-content;animation:marq 40s linear infinite}
+.strip:hover .track{animation-play-state:paused}
+.track span{direction:rtl;display:inline-flex;align-items:center;gap:22px;padding-inline:22px;font:700 clamp(18px,2.4vw,24px) "Noto Kufi Arabic",sans-serif;white-space:nowrap}
+.track span svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.6}
+.track span:nth-child(even){color:#0c2148}
+@keyframes marq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+
+/* drawing icons */
+svg.i [pathLength]{stroke-dasharray:1;stroke-dashoffset:0}
+.draw svg.i *{animation:draw 1.1s ease both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.facts div{transition:.3s;cursor:default}
+.facts div:hover{background:var(--soft)}
+.facts div:hover svg{animation:pop .6s ease}
+@keyframes pop{40%{transform:scale(1.25) rotate(-8deg)}}
+
+/* service cards: spotlight + tilt */
+.svc{position:relative;overflow:hidden;transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0));transition:transform .25s,border-color .25s,box-shadow .25s}
+.svc::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--x,50%) var(--y,-40%),#b48a4c2e,transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.svc:hover{transform:perspective(900px) rotateX(var(--rx,0)) rotateY(var(--ry,0)) translateY(-4px);box-shadow:0 18px 40px #0c21481f}
+.svc:hover::before{opacity:1}
+.svc .ic{position:relative;transition:.35s}
+.svc .ic::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px dashed var(--gold);opacity:0;transition:.35s}
+.svc:hover .ic{background:var(--gold);color:#fff}
+.svc:hover .ic::after{opacity:1;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.svc.enter{animation:card .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*70ms)}
+@keyframes card{from{opacity:0;transform:translateY(30px) scale(.97)}}
+.tabs{position:relative}
+.tabs button{position:relative;z-index:1;transition:color .3s}
+.tabs button[aria-selected=true]{background:none}
+.tabs .pill{position:absolute;top:5px;bottom:5px;border-radius:4px;background:var(--navy);transition:.4s cubic-bezier(.2,.7,.2,1)}
+
+/* about float */
+.about .pic img+img{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+.about .pic::before{content:"";position:absolute;inset:-14px -14px auto auto;width:60%;height:70%;border:2px solid var(--gold);border-radius:6px;z-index:-1;transform:translate(var(--mx,0),var(--my,0));transition:transform .2s}
+.about .pic{isolation:isolate}
+.mvv div{transition:transform .35s cubic-bezier(.2,.7,.2,1),background .3s,box-shadow .35s;position:relative}.mvv div:hover{background:var(--navy);color:#fff;transform:scale(1.12);z-index:2;box-shadow:0 18px 40px #0c214840}.mvv div:hover p{color:#c9d2e4}
+
+/* band parallax + steps line */
+.band img{height:130%;top:-15%;will-change:transform}
+.steps{position:relative}
+.steps::before{content:"";position:absolute;top:26px;inset-inline:26px;height:1.5px;background:linear-gradient(270deg,var(--gold2),#ffffff30);transform:scaleX(0);transform-origin:right;transition:transform 1.6s ease .2s}
+.steps.in::before{transform:scaleX(1)}
+.steps div{border:0!important}
+.steps b{position:relative;background:var(--navy);transition:.3s}
+.steps div:hover b{background:var(--gold);color:#fff;border-color:var(--gold)}
+.steps b,.steps h3,.steps p{transition:transform .35s cubic-bezier(.2,.7,.2,1),color .3s;transform-origin:right center}
+.steps b:hover{transform:scale(1.35)}
+.steps h3:hover{transform:scale(1.15);color:var(--gold2)}
+.steps p:hover{transform:scale(1.08);color:#fff}
+@media(max-width:860px){.steps::before{display:none}}
+
+/* featured package shimmer */
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+.pack{transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s;position:relative}
+.pack:hover{transform:scale(1.06);box-shadow:0 30px 70px #0c214838;z-index:2}
+.pack.picked{box-shadow:0 0 0 3px var(--gold),0 24px 60px #0c214830}
+.pack label{transition:transform .25s,color .25s;transform-origin:right center}
+.pack label:hover{transform:scale(1.06);color:var(--gold)}
+.pack label:has(input:checked){color:var(--gold);font-weight:600}
+.pack.featured{border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,conic-gradient(from var(--a),var(--gold),#f1d9a8,var(--navy2),var(--gold)) border-box;animation:rot 5s linear infinite}
+@keyframes rot{to{--a:360deg}}
+
+/* contact gradient */
+.info{background:linear-gradient(130deg,#0c2148,#1b3f7a,#0c2148,#3a2f1f);background-size:300% 300%;animation:grad 14s ease infinite}
+@keyframes grad{50%{background-position:100% 100%}}
+.info li{transition:.3s}.info li:hover{transform:translateX(-6px)}
+
+/* reveal */
+.js [data-r]{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--dl,0s)}
+.js [data-r=r]{transform:translateX(-50px)}.js [data-r=l]{transform:translateX(50px)}.js [data-r=z]{transform:scale(.9)}
+.js [data-r].in{opacity:1;transform:none}
+
+/* back to top */
+#top{position:fixed;z-index:30;bottom:20px;left:20px;width:52px;height:52px;border:0;border-radius:50%;background:var(--navy);color:#fff;cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(20px);transition:.35s;box-shadow:0 8px 24px #0006}
+#top.show{opacity:1;pointer-events:auto;transform:none}
+#top svg.ring{position:absolute;inset:0;width:52px;height:52px;transform:rotate(-90deg)}
+#top .ring circle{fill:none;stroke:var(--gold2);stroke-width:3;stroke-dasharray:1;stroke-dashoffset:var(--p,1)}
+#top:hover{background:var(--gold)}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important;scroll-behavior:auto!important}.js [data-r]{opacity:1;transform:none}.hero h1 span,.hero p,.hero .acts{opacity:1}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <span><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>الأحد – الخميس، ٨ صباحًا – ٨ مساءً</span>
+  <span><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><bdi>920 000 000</bdi> · info@alsanad-law.example</span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#home">
+    <svg viewBox="0 0 48 48"><path d="M24 6v34M14 40h20M10 12h28M24 9l0 3M10 12 5 26h10zM38 12l-5 14h10zM5 26a5 3 0 0 0 10 0M33 26a5 3 0 0 0 10 0"/></svg>
+    <span>السند<small>للمحاماة والاستشارات القانونية</small></span>
+  </a>
+  <nav id="nav">
+    <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#services">الخدمات</a><a href="#packages">الباقات</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a>
+  </nav>
+  <button class="menu" id="menu" aria-label="القائمة" aria-expanded="false"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="btn" href="#contact">احجز استشارة</a>
+</div></header>
+
+<section class="hero" id="home" aria-roledescription="carousel">
+  <video class="bgv" id="bgv" src="img/hero.mp4" poster="img/hero-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <div class="shade"></div>
+  <button id="vt" aria-label="إيقاف الفيديو"><svg class="i" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg></button>
+  <div class="slide on">
+    <div class="wrap">
+      <div class="kick">خدمات قانونية متكاملة <span class="typed"></span></div>
+      <h1 class="split">عدالة تُنجَز بثقة، وحقوق تُصان باحتراف</h1>
+      <p>شركة محاماة واستشارات قانونية تقف إلى جانب الأفراد والشركات: من الترافع أمام المحاكم وصياغة العقود، إلى التحكيم وتحصيل الحقوق وتصفية التركات.</p>
+      <div class="acts"><a class="btn" href="#contact">احجز استشارتك الآن</a><a class="btn ghost" href="#services">استعرض خدماتنا</a></div>
+    </div>
+  </div>
+  <div class="slide">
+    <div class="wrap">
+      <div class="kick">لقطاع الأعمال</div>
+      <h1 class="split">عقود محكمة تحمي أعمالك قبل أن يبدأ النزاع</h1>
+      <p>صياغة العقود ومراجعتها، وتأسيس الشركات وحوكمتها، وتحصيل الديون، مع مستشار قانوني يرافق منشأتك طوال العام.</p>
+      <div class="acts"><a class="btn" href="#packages">باقات الشركات</a><a class="btn ghost" href="#services">خدمات الشركات</a></div>
+    </div>
+  </div>
+  <div class="slide">
+    <div class="wrap">
+      <div class="kick">للأفراد والأسر</div>
+      <h1 class="split">نقف معك في قضيتك خطوة بخطوة حتى صدور الحكم</h1>
+      <p>الأحوال الشخصية، والتركات والوصايا، والقضايا العمالية، والتوثيق، باستشارة واضحة وسرية تامة.</p>
+      <div class="acts"><a class="btn" href="#contact">احجز استشارة</a><a class="btn ghost" href="#faq">الأسئلة الشائعة</a></div>
+    </div>
+  </div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="ctl"><div class="wrap">
+    <button id="nx" aria-label="الشريحة التالية"><svg class="i" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+    <button id="pv" aria-label="الشريحة السابقة"><svg class="i" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+    <div class="dots" id="dots"></div>
+    <div class="count"><b id="cur">٠١</b> / ٠٣</div>
+  </div></div>
+  <span class="scrolldn" aria-hidden="true"></span>
+</section>
+
+<div class="facts"><div class="wrap">
+  <div><svg class="i" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg><span><b>سرية تامة</b><small>كل قضية تُعامل بخصوصية كاملة</small></span></div>
+  <div><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .6 3 2.8 3 6"/></svg><span><b>فريق متخصص</b><small>محامون ومستشارون في كل مجال</small></span></div>
+  <div><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg><span><b>تواصل مستمر</b><small>تقارير دورية بمستجدات قضيتك</small></span></div>
+  <div><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 2v4M16 2v4M4 10h16"/></svg><span><b>مواعيد مرنة</b><small>حضوريًا أو عن بُعد</small></span></div>
+</div></div>
+
+<div class="stripbox" id="sbox"><button id="st" aria-controls="strip" aria-expanded="true" aria-label="إخفاء الشريط المتحرك" title="إخفاء الشريط"><svg class="i" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg></button><div class="strip" id="strip" aria-hidden="true"><div class="track" id="track"></div></div></div>
+
+<section class="about" id="about"><div class="wrap">
+  <div class="pic" id="pic" data-r="r"><img src="img/library.jpg" alt="مكتبة قانونية"><img src="img/justice.jpg" alt="تمثال العدالة"></div>
+  <div data-r="l">
+    <h2>شريكك القانوني للأفراد وقطاع الأعمال</h2>
+    <p class="lead">نقدّم حلولًا قانونية متكاملة تشمل التمثيل أمام المحاكم واللجان القضائية، وصياغة العقود المحلية والدولية، والوساطة والتحكيم، وتصفية التركات. يضم فريقنا محامين ومستشارين وباحثين يعملون وفق أعلى معايير الجودة المهنية.</p>
+    <div class="mvv">
+      <div><h3>رسالتنا</h3><p>حماية حقوق عملائنا بحلول قانونية واضحة وسريعة ومدروسة.</p></div>
+      <div><h3>أهدافنا</h3><p>تقليل المخاطر القانونية قبل وقوعها، وكسب الحقوق حين يقع النزاع.</p></div>
+      <div><h3>رؤيتنا</h3><p>أن نكون الخيار الأول للمشورة القانونية الموثوقة في المملكة.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="head" data-r>
+    <div><h2>خدماتنا القانونية</h2><p class="lead">اختر الفئة لتعرض الخدمات المناسبة لك.</p></div>
+    <div class="tabs" role="tablist"><span class="pill" id="pill"></span>
+      <button role="tab" id="t-ind" aria-selected="true" data-k="ind">للأفراد</button>
+      <button role="tab" id="t-co" aria-selected="false" data-k="co">للشركات</button>
+    </div>
+  </div>
+  <div class="grid" id="svc" role="tabpanel"></div>
+</div></section>
+
+<section class="band"><img src="img/gavel.jpg" alt="" id="plx"><div class="wrap">
+  <h2 data-r>كيف نعمل على قضيتك</h2>
+  <p class="lead" data-r style="--dl:.15s">أربع خطوات واضحة من أول اتصال حتى إغلاق الملف.</p>
+  <div class="steps" data-r>
+    <div><b>١</b><h3>الاستشارة الأولى</h3><p>نستمع إليك ونفهم وقائع قضيتك ونطّلع على مستنداتك.</p></div>
+    <div><b>٢</b><h3>دراسة الموقف</h3><p>نحلل الموقف النظامي ونوضح لك الخيارات والمخاطر المتوقعة.</p></div>
+    <div><b>٣</b><h3>خطة العمل</h3><p>نتفق على المسار والأتعاب والمدة بعقد مكتوب وواضح.</p></div>
+    <div><b>٤</b><h3>التنفيذ والمتابعة</h3><p>نباشر الإجراءات ونُطلعك على كل مستجد حتى صدور الحكم وتنفيذه.</p></div>
+  </div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <div class="head" data-r><div><h2>الباقات</h2><p class="lead">اختر الخدمات التي تحتاجها، وسنرسل لك عرض سعر مفصّلًا.</p></div></div>
+  <div class="pk">
+    <div class="pack" data-r="z">
+      <span class="tag">للأفراد</span>
+      <h3>الباقة الأولى</h3>
+      <p>لمن يحتاج دعمًا قانونيًا في قضية أو معاملة شخصية.</p>
+      <fieldset id="p1"></fieldset>
+      <button class="btn" data-p="p1" data-n="الباقة الأولى (أفراد)">اطلب عرض سعر</button>
+    </div>
+    <div class="pack featured" data-r="z" style="--dl:.15s">
+      <span class="tag">للشركات · عقد سنوي</span>
+      <h3>الباقة الثانية</h3>
+      <p>مستشار قانوني لمنشأتك طوال العام بتكلفة ثابتة.</p>
+      <fieldset id="p2"></fieldset>
+      <button class="btn" data-p="p2" data-n="الباقة الثانية (شركات)">اطلب عرض سعر</button>
+    </div>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+  <div data-r="r"><h2>أسئلة شائعة</h2><p class="lead">إجابات مختصرة عمّا يسألنا عنه العملاء عادةً. لم تجد سؤالك؟ تواصل معنا.</p><img src="img/books.jpg" alt="كتب قانونية"></div>
+  <div id="qa" data-r="l"></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="info" data-r="r">
+    <h2>تواصل معنا</h2>
+    <p>فريقنا جاهز للإجابة عن استفساراتك وتحديد موعد استشارتك.</p>
+    <ul>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><small>الهاتف الموحد</small><bdi>920 000 000</bdi></span></li>
+      <li><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>البريد الإلكتروني</small>info@alsanad-law.example</span></li>
+      <li><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>العنوان</small>طريق الملك فهد، حي العليا، الرياض</span></li>
+      <li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><small>ساعات العمل</small>الأحد – الخميس، ٨ صباحًا – ٨ مساءً</span></li>
+    </ul>
+  </div>
+  <form id="book" novalidate data-r="l">
+    <h2>احجز استشارة</h2>
+    <div class="full seg" role="radiogroup" aria-label="نوع العميل">
+      <label><input type="radio" name="who" id="who-ind" value="فرد" checked> فرد</label>
+      <label><input type="radio" name="who" id="who-co" value="شركة"> شركة / منشأة</label>
+    </div>
+    <label>الاسم<input id="f-name" required autocomplete="name"></label>
+    <label>رقم الجوال<input id="f-phone" type="tel" required inputmode="tel" placeholder="05xxxxxxxx" dir="ltr"></label>
+    <label>البريد الإلكتروني<input id="f-email" type="email" autocomplete="email" dir="ltr"></label>
+    <label>نوع القضية<select id="f-type" required></select></label>
+    <label class="full">تفاصيل مختصرة<textarea id="f-msg" placeholder="اكتب نبذة عن موضوعك…"></textarea></label>
+    <div class="full"><button class="btn" type="submit">إرسال الطلب</button></div>
+    <p id="ok" role="status"></p>
+  </form>
+</div></section>
+
+<button id="top" aria-label="العودة للأعلى"><svg class="ring" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" pathLength="1"/></svg><svg class="i" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg></button>
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#home"><span>السند<small>للمحاماة والاستشارات القانونية</small></span></a><p style="margin-top:14px">حلول قانونية للأفراد والشركات، من الاستشارة حتى تنفيذ الحكم.</p></div>
+    <div><h3>روابط</h3><ul><li><a href="#about">من نحن</a></li><li><a href="#services">الخدمات</a></li><li><a href="#packages">الباقات</a></li><li><a href="#contact">تواصل معنا</a></li></ul></div>
+    <div><h3>أبرز الخدمات</h3><ul id="fs"></ul></div>
+    <div><h3>تواصل</h3><ul><li><bdi>920 000 000</bdi></li><li>info@alsanad-law.example</li><li>الرياض، المملكة العربية السعودية</li></ul></div>
+  </div>
+  <div class="base"><span>© ٢٠٢٦ شركة السند للمحاماة والاستشارات القانونية. جميع الحقوق محفوظة.</span><span>نسخة تجريبية: الاسم وبيانات التواصل افتراضية.</span></div>
+</div></footer>
+
+<script>
+{
+const ic={
+  court:'<path d="M3 10h18L12 4zM5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/>',
+  chat:'<path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/>',
+  family:'<circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.2-6 5-6s5 2.7 5 6M13 20c0-2.6 1.8-5 4-5s4 2.4 4 5"/>',
+  will:'<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/>',
+  stamp:'<path d="M9 4h6v6l2 3H7l2-3zM5 16h14v4H5z"/>',
+  work:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/>',
+  money:'<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M7 9v.01M17 15v.01"/>',
+  build:'<path d="M4 21V7l8-4 8 4v14M9 21v-5h6v5M8 10h.01M12 10h.01M16 10h.01"/>',
+  doc:'<path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h3"/><path d="m14 17 1.5 1.5L19 15"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
+  bulb:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+  scale:'<path d="M12 4v16M7 20h10M5 7h14M5 7l-3 7h6zM19 7l-3 7h6z"/>',
+  shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'
+};
+const S={
+ ind:[
+  ['court','الترافع والتقاضي','تمثيلك أمام المحاكم بدرجاتها واللجان شبه القضائية، من صحيفة الدعوى حتى تنفيذ الحكم.',['جزائي','حقوقي','إداري']],
+  ['family','الأحوال الشخصية','قضايا الطلاق والخلع والحضانة والنفقة والزيارة، بأسلوب يراعي خصوصية الأسرة.',['حضانة','نفقة','خلع']],
+  ['will','التركات والوصايا','حصر الورثة وقسمة التركات وتصفيتها، وكتابة الوصايا بما يوافق الشرع والنظام.',['حصر ورثة','قسمة','وصايا']],
+  ['work','القضايا العمالية','المطالبة بالمستحقات والتعويض عن الفصل غير المشروع أمام المحاكم العمالية.',['مستحقات','فصل تعسفي']],
+  ['stamp','التوثيق','إصدار الوكالات وإفراغ الصكوك العقارية وتوثيق العقود والإقرارات.',['وكالات','صكوك','إقرارات']],
+  ['chat','الاستشارات القانونية','رأي قانوني واضح ومكتوب في موضوعك، حضوريًا أو عن بُعد.',['حضوري','عن بُعد']]
+ ],
+ co:[
+  ['build','تأسيس الشركات والحوكمة','تأسيس الشركات وعقود التأسيس واللوائح الداخلية وأنظمة الحوكمة والامتثال.',['تأسيس','حوكمة','امتثال']],
+  ['doc','العقود والاتفاقيات','صياغة العقود المحلية والدولية ومراجعتها وتحليل مخاطرها قبل التوقيع.',['صياغة','مراجعة','تدقيق']],
+  ['money','تحصيل الديون','تحصيل المستحقات وديًا ثم قضائيًا عبر محاكم التنفيذ، مع تقارير متابعة.',['ودي','تنفيذ']],
+  ['scale','التحكيم والوساطة','حل النزاعات التجارية بعيدًا عن أروقة المحاكم بالتحكيم والوساطة والتسوية.',['تحكيم','وساطة','تسوية']],
+  ['globe','الاستثمار الأجنبي','إصدار التراخيص والتسجيل لدى الجهات المختصة ودعم المستثمر بعد دخوله السوق.',['تراخيص','تسجيل']],
+  ['bulb','الملكية الفكرية','تسجيل العلامات التجارية وبراءات الاختراع وحماية حقوق المؤلف والدفاع عنها.',['علامات','براءات','حقوق مؤلف']],
+  ['court','القضايا التجارية','الترافع في النزاعات بين الشركاء والموردين والعملاء أمام المحاكم التجارية.',['شركاء','موردون']],
+  ['shield','المستشار القانوني الدائم','مستشار مخصص لمنشأتك يراجع قراراتها ويحمي مصالحها على مدار العام.',['عقد سنوي']]
+ ]
+};
+const svg=k=>`<svg class="i" viewBox="0 0 24 24">${ic[k]}</svg>`;
+const grid=document.getElementById('svc');
+const show=k=>{
+  grid.innerHTML=S[k].map(([i,t,d,tags],n)=>`<article class="svc enter" style="--i:${n}"><div class="ic">${svg(i)}</div><h3>${t}</h3><p>${d}</p><ul>${tags.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+  grid.querySelectorAll('svg.i *').forEach(p=>p.setAttribute('pathLength',1));
+  grid.querySelectorAll('.svc').forEach(c=>{
+    c.addEventListener('mouseenter',()=>{const ic=c.querySelector('.ic');ic.classList.remove('draw');void ic.offsetWidth;ic.classList.add('draw')});
+    c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+      c.style.setProperty('--x',x*100+'%');c.style.setProperty('--y',y*100+'%');
+      if(!still){c.style.setProperty('--rx',((.5-y)*8).toFixed(2)+'deg');c.style.setProperty('--ry',((x-.5)*8).toFixed(2)+'deg')}});
+    c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')});
+  });
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+  movePill();
+};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pill=document.getElementById('pill');
+const movePill=()=>{const b=document.querySelector('.tabs button[aria-selected=true]');if(!b)return;pill.style.width=b.offsetWidth+'px';pill.style.left=b.offsetLeft+'px'};
+addEventListener('resize',movePill);
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));
+show('ind');
+
+const P={p1:['الترافع والتقاضي','الأحوال الشخصية','التركات والوصايا','القضايا العمالية','التوثيق','الاستشارات القانونية'],
+         p2:['صياغة العقود ومراجعتها','تحصيل الديون','التحكيم والوساطة','الملكية الفكرية','الحوكمة والامتثال','المستشار القانوني الدائم']};
+for(const id in P) document.getElementById(id).innerHTML=P[id].map((x,i)=>`<label><input type="checkbox" id="${id}-${i}" value="${x}"> ${x}</label>`).join('');
+
+const types=[...S.ind,...S.co].map(s=>s[1]).filter((v,i,a)=>a.indexOf(v)===i);
+const sel=document.getElementById('f-type');
+sel.innerHTML='<option value="">اختر نوع القضية</option>'+types.map(t=>`<option>${t}</option>`).join('')+'<option>أخرى</option>';
+document.getElementById('fs').innerHTML=types.slice(0,6).map(t=>`<li><a href="#services">${t}</a></li>`).join('');
+
+const msg=document.getElementById('f-msg');
+document.querySelectorAll('.pack .btn').forEach(b=>b.addEventListener('click',()=>{
+  const picked=[...document.querySelectorAll(`#${b.dataset.p} input:checked`)].map(x=>x.value);
+  document.getElementById(b.dataset.p==='p2'?'who-co':'who-ind').checked=true;
+  msg.value=`طلب عرض سعر: ${b.dataset.n}\nالخدمات المطلوبة: ${picked.length?picked.join('، '):'لم أحدد بعد'}`;
+  document.getElementById('contact').scrollIntoView();
+  document.getElementById('f-name').focus({preventScroll:true});
+}));
+
+const QA=[
+ ['هل الاستشارة الأولى مجانية؟','نخصص جلسة تعريفية قصيرة لفهم موضوعك وتحديد الخدمة المناسبة، ثم نوضح الأتعاب قبل البدء في أي عمل.'],
+ ['هل يمكن الاستشارة عن بُعد؟','نعم، نقدم الاستشارات عبر الاتصال المرئي أو الهاتف، ونستلم المستندات إلكترونيًا.'],
+ ['كيف تُحدد أتعاب المحاماة؟','تُحدد حسب نوع القضية وتعقيدها ومراحلها، ونكتبها في عقد واضح قبل مباشرة العمل.'],
+ ['ما المستندات التي أحتاجها؟','الهوية الوطنية أو السجل التجاري، وأي عقود أو مراسلات أو أحكام سابقة تتعلق بالموضوع.'],
+ ['هل تتعاملون مع الشركات خارج الرياض؟','نعم، نخدم عملاءنا في مختلف مناطق المملكة، ونترافع أمام المحاكم عبر منصات التقاضي الإلكتروني.']
+];
+document.getElementById('qa').innerHTML=QA.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+
+const form=document.getElementById('book'),ok=document.getElementById('ok');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=document.getElementById('f-name'),phone=document.getElementById('f-phone');
+  ok.style.display='block';
+  if(!name.value.trim()||!phone.value.trim()||!sel.value){ok.textContent='فضلًا أكمل الاسم ورقم الجوال ونوع القضية.';return}
+  ok.textContent=`شكرًا ${name.value.trim()}، تم تسجيل طلبك في هذه الصفحة التجريبية. لم يُرسل الطلب لأي جهة بعد، ويحتاج الموقع الفعلي إلى ربط النموذج ببريد المكتب أو نظامه.`;
+  form.reset();
+});
+
+/* ---------- hero slider ---------- */
+const slides=[...document.querySelectorAll('.slide')],dots=document.getElementById('dots'),cur=document.getElementById('cur');
+const AR='٠١٢٣٤٥٦٧٨٩',ar=n=>String(n).padStart(2,'0').replace(/\d/g,d=>AR[d]);
+document.querySelectorAll('.split').forEach(h=>{h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span style="--i:${i}">${w}</span>`).join(' ')});
+dots.innerHTML=slides.map((_,i)=>`<button aria-label="الشريحة ${i+1}"><i></i></button>`).join('');
+const DUR=7000;dots.style.setProperty('--d',DUR+'ms');
+let at=0,timer;
+const go=n=>{
+  at=(n+slides.length)%slides.length;
+  slides.forEach((s,i)=>s.classList.toggle('on',i===at));
+  [...dots.children].forEach((d,i)=>{d.classList.remove('on');if(i===at){void d.offsetWidth;d.classList.add('on')}});
+  cur.textContent=ar(at+1);
+  clearTimeout(timer);if(!still)timer=setTimeout(()=>go(at+1),DUR);
+};
+dots.addEventListener('click',e=>{const b=e.target.closest('button');if(b)go([...dots.children].indexOf(b))});
+document.getElementById('nx').addEventListener('click',()=>go(at+1));
+document.getElementById('pv').addEventListener('click',()=>go(at-1));
+let sx=null;const hero=document.getElementById('home');
+hero.addEventListener('pointerdown',e=>sx=e.clientX);
+hero.addEventListener('pointerup',e=>{if(sx!==null&&Math.abs(e.clientX-sx)>60)go(at+(e.clientX>sx?1:-1));sx=null});
+addEventListener('keydown',e=>{if(hero.getBoundingClientRect().bottom<0)return;if(e.key==='ArrowLeft')go(at+1);if(e.key==='ArrowRight')go(at-1)});
+go(0);
+
+/* ---------- background video ---------- */
+const bgv=document.getElementById('bgv'),vt=document.getElementById('vt');
+const PAUSE='<svg class="i" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>',PLAY='<svg class="i" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg>';
+const setV=on=>{if(on){bgv.play().catch(()=>{})}else bgv.pause();vt.innerHTML=on?PAUSE:PLAY;vt.setAttribute('aria-label',on?'إيقاف الفيديو':'تشغيل الفيديو')};
+vt.addEventListener('click',()=>setV(bgv.paused));
+if(still)setV(false);
+
+/* ---------- typewriter ---------- */
+const words=['للأفراد','للشركات','لرواد الأعمال','للمستثمرين'],ty=document.querySelector('.typed');
+let wi=0,ci=0,del=false;
+const type=()=>{const w=words[wi];ty.textContent=w.slice(0,ci);
+  if(!del&&ci===w.length){del=true;return setTimeout(type,1600)}
+  if(del&&ci===0){del=false;wi=(wi+1)%words.length}
+  ci+=del?-1:1;setTimeout(type,del?45:110)};
+if(still)ty.textContent=words[0];else type();
+
+/* ---------- particle background ---------- */
+const cv=document.getElementById('fx'),cx=cv.getContext('2d');
+let W,H,pts=[],mouse={x:-999,y:-999},live=true;
+const size=()=>{const r=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0);
+  const n=Math.min(90,Math.round(W*H/14000));pts=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.8+.6}))};
+const ro=new ResizeObserver(size);ro.observe(cv);
+hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top});
+hero.addEventListener('pointerleave',()=>{mouse.x=mouse.y=-999});
+const frame=()=>{
+  cx.clearRect(0,0,W,H);
+  for(const p of pts){
+    const dx=p.x-mouse.x,dy=p.y-mouse.y,d=Math.hypot(dx,dy);
+    if(d<140&&d>0){p.x+=dx/d*1.4;p.y+=dy/d*1.4}
+    p.x+=p.vx;p.y+=p.vy;
+    if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+    cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fillStyle='rgba(214,178,122,.75)';cx.fill();
+  }
+  for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
+    const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+    if(d<120){cx.strokeStyle=`rgba(214,178,122,${(1-d/120)*.35})`;cx.lineWidth=.7;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}
+  }
+  for(const p of pts){const d=Math.hypot(p.x-mouse.x,p.y-mouse.y);
+    if(d<180){cx.strokeStyle=`rgba(255,255,255,${(1-d/180)*.5})`;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(mouse.x,mouse.y);cx.stroke()}}
+  if(live&&!still)requestAnimationFrame(frame);
+};
+const heroIO=new IntersectionObserver(([e])=>{const was=live;live=e.isIntersecting;if(live&&!was&&!still)requestAnimationFrame(frame)});
+heroIO.observe(hero);
+requestAnimationFrame(frame);
+
+/* ---------- moving strip ---------- */
+const run=types.map(t=>`<span>${t}<svg viewBox="0 0 24 24">${ic.scale}</svg></span>`).join('');
+document.getElementById('track').innerHTML=run+run;
+
+/* ---------- strip toggle ---------- */
+const sbox=document.getElementById('sbox'),st=document.getElementById('st');
+const setStrip=on=>{sbox.classList.toggle('off',!on);st.setAttribute('aria-expanded',on);const l=on?'إخفاء الشريط المتحرك':'إظهار الشريط المتحرك';st.setAttribute('aria-label',l);st.title=l;try{localStorage.setItem('strip',on?'1':'0')}catch(_){}};
+st.addEventListener('click',()=>setStrip(sbox.classList.contains('off')));
+try{if(localStorage.getItem('strip')==='0')setStrip(false)}catch(_){}
+
+/* ---------- picked packages ---------- */
+document.querySelectorAll('.pack fieldset').forEach(f=>f.addEventListener('change',()=>f.closest('.pack').classList.toggle('picked',!!f.querySelector('input:checked'))));
+
+/* ---------- icons draw ---------- */
+document.querySelectorAll('.facts svg.i *, .info svg.i *').forEach(p=>p.setAttribute('pathLength',1));
+
+/* ---------- scroll reveal ---------- */
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');rv.unobserve(t);setTimeout(()=>t.removeAttribute('data-r'),1600)}}),{threshold:.15});
+document.querySelectorAll('[data-r]').forEach(el=>rv.observe(el));
+const fio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('div').forEach((d,i)=>setTimeout(()=>d.classList.add('draw'),i*180));fio.unobserve(e.target)}}),{threshold:.4});
+fio.observe(document.querySelector('.facts'));
+
+/* ---------- scroll effects ---------- */
+const hd=document.querySelector('header'),top=document.getElementById('top'),plx=document.getElementById('plx'),band=document.querySelector('.band'),ring=top.querySelector('.ring');
+let tick=false;
+const onScroll=()=>{tick=false;const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+  hd.classList.toggle('small',y>80);
+  top.classList.toggle('show',y>600);
+  ring.style.setProperty('--p',(1-y/max).toFixed(3));
+  if(!still){const r=band.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)plx.style.transform=`translateY(${(r.top/innerHeight-.5)*-80}px)`}};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+onScroll();
+top.addEventListener('click',()=>scrollTo({top:0,behavior:still?'auto':'smooth'}));
+
+/* ---------- about frame follows mouse ---------- */
+const pic=document.getElementById('pic');
+pic.addEventListener('pointermove',e=>{if(still)return;const r=pic.getBoundingClientRect();pic.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5)*24+'px');pic.style.setProperty('--my',((e.clientY-r.top)/r.height-.5)*24+'px')});
+pic.addEventListener('pointerleave',()=>{pic.style.setProperty('--mx','0px');pic.style.setProperty('--my','0px')});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
